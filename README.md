@@ -10,6 +10,10 @@ For ColorOS 17. Application source code is private.
 
 支持运行在 ColorOS 16 上，但功能可用性不做保证。
 
+### 2.6.6
+
+- 模块护盾新增维修空间保护。已安装模块护盾的用户，请在 OPLUS 盒子中重新安装模块护盾，重启后生效。
+
 ### 2.6.5
 
 - 修复检测更新误选 OPEX 更新包的问题，恢复正确读取和上报系统 OTA 更新信息。
