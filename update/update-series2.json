@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "versionCode": 65,
-  "versionName": "2.6.6",
-  "publishedAt": "2026-11-28T19:01:47Z",
-  "changelog": "模块护盾新增维修空间保护。已安装模块护盾的用户，请在 OPLUS 盒子中重新安装模块护盾，重启后生效。\r\n",
+  "versionCode": 66,
+  "versionName": "2.6.7",
+  "publishedAt": "2026-12-02T20:50:18Z",
+  "changelog": "优化增强型本地安装功能兼容性。跨机型安装支持从北美版刷至大陆或其他地区版本，已经过一加 15 验证。如有问题，请反馈给酷安 @大侠阿木。\n",
   "maxForcedVersionCode": 0,
-  "policyRevision": 34,
-  "url": "https://ghfast.top/https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.6/OPLUSBox-2.6.6.apk",
+  "policyRevision": 35,
+  "url": "https://gh.3w.pm/https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.7/OPLUSBox-2.6.7.apk",
   "urls": [
-    "https://ghfast.top/https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.6/OPLUSBox-2.6.6.apk",
-    "https://gh-proxy.com/https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.6/OPLUSBox-2.6.6.apk",
-    "https://ghproxy.net/https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.6/OPLUSBox-2.6.6.apk",
-    "https://ghp.keleyaa.com/https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.6/OPLUSBox-2.6.6.apk",
-    "https://gh.monlor.com/https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.6/OPLUSBox-2.6.6.apk",
-    "https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.6/OPLUSBox-2.6.6.apk"
+    "https://gh.3w.pm/https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.7/OPLUSBox-2.6.7.apk",
+    "https://ghp.keleyaa.com/https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.7/OPLUSBox-2.6.7.apk",
+    "https://gh.monlor.com/https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.7/OPLUSBox-2.6.7.apk",
+    "https://v6.gh-proxy.org/https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.7/OPLUSBox-2.6.7.apk",
+    "https://v6.gh-proxy.com/https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.7/OPLUSBox-2.6.7.apk",
+    "https://github.com/daxiaamu/OPlusBox/releases/download/v2.6.7/OPLUSBox-2.6.7.apk"
   ],
-  "sha256": "3e20ea4aa8e45eaf89526f833030c3f2232aaad84fc19730ca61c9f7d3be732d",
-  "size": 9764532,
-  "releaseUrl": "https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.6",
+  "sha256": "da7ba1db3f94f0cceb3a9bc5b449a7d9ec2418289ffc7f024b4c88076c289183",
+  "size": 9768628,
+  "releaseUrl": "https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.7",
   "policyReason": "Regular optional update"
 }
