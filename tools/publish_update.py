@@ -1,4 +1,22 @@
-import hashlib,json,os,pathlib,re,subprocess,tempfile,urllib.request,urllib.parse
+import hashlib,json,os,pathlib,re,subprocess,time,urllib.request,urllib.parse
+from concurrent.futures import ThreadPoolExecutor
+
+
+CDN_HOSTS = (
+    'ghfast.top', 'gh-proxy.com', 'ghproxy.net', 'gh.llkk.cc',
+    'ghp.keleyaa.com', 'gh.monlor.com', 'gh.jasonzeng.dev', 'gh.3w.pm',
+    'gh-proxy.org', 'v6.gh-proxy.com', 'v6.gh-proxy.org',
+    'github.moeyy.xyz', 'ghproxy.cc', 'hub.gitmirror.com', 'cors.isteed.cc',
+    'gh-proxy.net', 'ghproxy.cfd', 'ghproxy.homeboyc.cn', 'gh.xxooo.cf',
+    'gitproxy.click', 'ghp.ci', 'ghfile.geekbang.fun', 'gh.api.99988866.xyz',
+    'gh.ddlc.top', 'ghproxy.markxu.icu',
+)
+
+
+def cdn_candidates(official, sha):
+    yield from (f'https://{host}/{official}' for host in CDN_HOSTS)
+    yield f'https://ghproxy.vip/{official}?sha={sha}'
+    yield 'https://xget.xi-xu.me/gh' + urllib.parse.urlparse(official).path
 
 def download_verified(url,expected_sha,expected_size):
     if urllib.parse.urlparse(url).scheme!='https': raise ValueError('HTTPS required')
@@ -7,7 +25,10 @@ def download_verified(url,expected_sha,expected_size):
             if urllib.parse.urlparse(newurl).scheme!='https': raise ValueError('Non-HTTPS redirect')
             return super().redirect_request(req,fp,code,msg,headers,newurl)
     opener=urllib.request.build_opener(HttpsOnlyRedirect())
-    with opener.open(urllib.request.Request(url,headers={'User-Agent':'OPLUSBox-release-validator'}),timeout=30) as response:
+    headers={'User-Agent':'OPLUSBox-release-validator','Accept-Encoding':'identity'}
+    with opener.open(urllib.request.Request(url,headers=headers),timeout=30) as response:
+        if response.status != 200 or response.headers.get_content_type() in {'text/html','application/xhtml+xml'}:
+            return False
         digest=hashlib.sha256(); total=0
         while True:
             block=response.read(1024*1024)
@@ -16,6 +37,31 @@ def download_verified(url,expected_sha,expected_size):
             if total>expected_size: raise ValueError('Oversize CDN response')
             digest.update(block)
         return total==expected_size and digest.hexdigest()==expected_sha
+
+
+def pick_cdns(official, sha, size):
+    def benchmark(url):
+        host=urllib.parse.urlparse(url).hostname
+        start=time.monotonic()
+        try:
+            valid=download_verified(url,sha,size)
+        except Exception as error:
+            print(f'CDN unavailable: {host}: {type(error).__name__}',flush=True)
+            return None
+        elapsed=time.monotonic()-start
+        if not valid:
+            print(f'CDN rejected: {host}: response, size, or SHA-256 mismatch',flush=True)
+            return None
+        print(f'CDN verified: {host} {elapsed:.3f}s {size} bytes {sha}',flush=True)
+        return elapsed,url
+
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        results=sorted(result for result in pool.map(benchmark,cdn_candidates(official,sha)) if result is not None)
+    selected=[url for _,url in results[:5]]
+    assert len({urllib.parse.urlparse(url).hostname for url in selected})==5, 'Five verified CDN hosts required; previous manifest preserved'
+    print('Selected CDNs: '+', '.join(urllib.parse.urlparse(url).hostname for url in selected),flush=True)
+    return selected
+
 
 def main():
     event=json.loads(pathlib.Path(os.environ['GITHUB_EVENT_PATH']).read_text())
@@ -37,15 +83,7 @@ def main():
     if target.exists():
         previous=json.loads(target.read_text()); assert revision>previous['policyRevision'] and code>previous['versionCode']
     official=assets[0]['browser_download_url']; assert urllib.parse.urlparse(official).hostname=='github.com'
-    candidates=[f'https://{host}/{official}' for host in ['ghfast.top','gh-proxy.com','ghproxy.net','gh.llkk.cc','ghp.keleyaa.com','gh.monlor.com','ghproxy.vip','gh.jasonzeng.dev','gh.3w.pm','gh-proxy.org']]
-    good=[]
-    for url in candidates:
-        try:
-            if download_verified(url,sha,size): good.append(url)
-        except Exception as error: print(f'CDN unavailable: {urllib.parse.urlparse(url).hostname}: {type(error).__name__}')
-        if len(good)>=5: break
-    assert len({urllib.parse.urlparse(u).hostname for u in good})>=5, 'Five verified CDN hosts required; previous manifest preserved'
-    good.append(official)
+    good=pick_cdns(official,sha,size)+[official]
     data=dict(schemaVersion=1,channel=channel,versionCode=code,versionName=name,publishedAt=release['published_at'],changelog=release.get('body') or '',maxForcedVersionCode=forced,policyRevision=revision,url=good[0],urls=good,sha256=sha,size=size,releaseUrl=release['html_url'],policyReason=policy['reason'])
     temporary=target.with_suffix('.tmp');temporary.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');temporary.replace(target)
 if __name__=='__main__':main()
