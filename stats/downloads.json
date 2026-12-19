@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "repository": "daxiaamu/OPlusBox",
-  "updatedAt": "2026-12-19T00:42:28Z",
-  "totalDownloads": 9351,
+  "updatedAt": "2026-12-19T06:30:18Z",
+  "totalDownloads": 9366,
   "downloadsByRepository": {
-    "daxiaamu/OPlusBox": 9039,
-    "Xposed-Modules-Repo/com.daxiaamu.oplusbox": 312
+    "daxiaamu/OPlusBox": 9047,
+    "Xposed-Modules-Repo/com.daxiaamu.oplusbox": 319
   },
   "assets": [
     {
@@ -13,7 +13,7 @@
       "id": 824013500,
       "tag": "66-2.6.7",
       "name": "OPLUSBox-2.6.7.apk",
-      "downloads": 53,
+      "downloads": 55,
       "publishedAt": "2026-12-02T20:50:21Z",
       "available": true
     },
@@ -22,7 +22,7 @@
       "id": 824013035,
       "tag": "v2.6.7",
       "name": "OPLUSBox-2.6.7.apk",
-      "downloads": 569,
+      "downloads": 577,
       "publishedAt": "2026-12-02T20:50:18Z",
       "available": true
     },
@@ -40,7 +40,7 @@
       "id": 805655214,
       "tag": "65-2.6.6",
       "name": "OPLUSBox-2.6.6.apk",
-      "downloads": 19,
+      "downloads": 20,
       "publishedAt": "2026-11-28T19:01:44Z",
       "available": true
     },
@@ -58,7 +58,7 @@
       "id": 792564993,
       "tag": "64-2.6.5",
       "name": "OPLUSBox-2.6.5.apk",
-      "downloads": 26,
+      "downloads": 27,
       "publishedAt": "2026-11-25T18:00:35Z",
       "available": true
     },
@@ -76,7 +76,7 @@
       "id": 788474125,
       "tag": "63-2.6.4",
       "name": "OPLUSBox-2.6.4.apk",
-      "downloads": 14,
+      "downloads": 15,
       "publishedAt": "2026-11-24T19:04:33Z",
       "available": true
     },
@@ -94,7 +94,7 @@
       "id": 776053942,
       "tag": "62-2.6.3",
       "name": "OPLUSBox-2.6.3.apk",
-      "downloads": 32,
+      "downloads": 33,
       "publishedAt": "2026-11-21T15:57:30Z",
       "available": true
     },
@@ -103,7 +103,7 @@
       "id": 757163030,
       "tag": "27-2.6.2",
       "name": "OPLUSBox-2.6.2.apk",
-      "downloads": 27,
+      "downloads": 28,
       "publishedAt": "2026-11-17T01:34:22Z",
       "available": true
     },
