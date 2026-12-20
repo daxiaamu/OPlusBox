@@ -1,18 +1,18 @@
 # APK 下载统计
 
-累计记录：**9,450 次**
+累计记录：**9,455 次**
 
-最近统计变化：2026-12-20T18:38:32Z（UTC）
+最近统计变化：2026-12-20T22:34:45Z（UTC）
 
 | 仓库 | 累计记录 |
 | --- | ---: |
-| [daxiaamu/OPlusBox](https://github.com/daxiaamu/OPlusBox) | 9,122 |
+| [daxiaamu/OPlusBox](https://github.com/daxiaamu/OPlusBox) | 9,127 |
 | [Xposed-Modules-Repo/com.daxiaamu.oplusbox](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox) | 328 |
 
 | 仓库 | 版本 | APK | 下载次数 | 状态 |
 | --- | --- | --- | ---: | --- |
 | Xposed-Modules-Repo/com.daxiaamu.oplusbox | [66-2.6.7](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox/releases/tag/66-2.6.7) | OPLUSBox-2.6.7.apk | 63 | 可下载 |
-| daxiaamu/OPlusBox | [v2.6.7](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.7) | OPLUSBox-2.6.7.apk | 637 | 可下载 |
+| daxiaamu/OPlusBox | [v2.6.7](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.7) | OPLUSBox-2.6.7.apk | 641 | 可下载 |
 | daxiaamu/OPlusBox | [v2.6.6](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.6) | OPLUSBox-2.6.6.apk | 570 | 可下载 |
 | Xposed-Modules-Repo/com.daxiaamu.oplusbox | [65-2.6.6](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox/releases/tag/65-2.6.6) | OPLUSBox-2.6.6.apk | 20 | 可下载 |
 | daxiaamu/OPlusBox | [v2.6.5](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.5) | OPLUSBox-2.6.5.apk | 432 | 可下载 |
@@ -55,7 +55,7 @@
 | daxiaamu/OPlusBox | [v1.9.14](https://github.com/daxiaamu/OPlusBox/releases/tag/v1.9.14) | OPLUSBox-1.9.14.apk | 446 | 可下载 |
 | daxiaamu/OPlusBox | [v1.9.13](https://github.com/daxiaamu/OPlusBox/releases/tag/v1.9.13) | OPLUSBox-1.9.13.apk | 18 | 可下载 |
 | daxiaamu/OPlusBox | [v1.9.12](https://github.com/daxiaamu/OPlusBox/releases/tag/v1.9.12) | OPLUSBox-1.9.12.apk | 21 | 可下载 |
-| daxiaamu/OPlusBox | [v1.9.11](https://github.com/daxiaamu/OPlusBox/releases/tag/v1.9.11) | OPLUSBox-1.9.11.apk | 25 | 可下载 |
+| daxiaamu/OPlusBox | [v1.9.11](https://github.com/daxiaamu/OPlusBox/releases/tag/v1.9.11) | OPLUSBox-1.9.11.apk | 26 | 可下载 |
 | daxiaamu/OPlusBox | [v1.9.10](https://github.com/daxiaamu/OPlusBox/releases/tag/v1.9.10) | OPLUSBox-1.9.10.apk | 61 | 可下载 |
 
 每小时及发布事件后自动统计，也可在 Actions 中手动运行。
