@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "repository": "daxiaamu/OPlusBox",
-  "updatedAt": "2026-12-21T02:21:39Z",
-  "totalDownloads": 9464,
+  "updatedAt": "2026-12-21T09:18:25Z",
+  "totalDownloads": 9479,
   "downloadsByRepository": {
-    "daxiaamu/OPlusBox": 9136,
-    "Xposed-Modules-Repo/com.daxiaamu.oplusbox": 328
+    "daxiaamu/OPlusBox": 9149,
+    "Xposed-Modules-Repo/com.daxiaamu.oplusbox": 330
   },
   "assets": [
     {
@@ -13,7 +13,7 @@
       "id": 824013500,
       "tag": "66-2.6.7",
       "name": "OPLUSBox-2.6.7.apk",
-      "downloads": 63,
+      "downloads": 65,
       "publishedAt": "2026-12-02T20:50:21Z",
       "available": true
     },
@@ -22,7 +22,7 @@
       "id": 824013035,
       "tag": "v2.6.7",
       "name": "OPLUSBox-2.6.7.apk",
-      "downloads": 650,
+      "downloads": 658,
       "publishedAt": "2026-12-02T20:50:18Z",
       "available": true
     },
@@ -112,7 +112,7 @@
       "id": 757162550,
       "tag": "v2.6.2",
       "name": "OPLUSBox-2.6.2.apk",
-      "downloads": 549,
+      "downloads": 550,
       "publishedAt": "2026-11-17T01:34:16Z",
       "available": true
     },
@@ -184,7 +184,7 @@
       "id": 748473609,
       "tag": "v2.5.3",
       "name": "OPLUSBox-2.5.3.apk",
-      "downloads": 299,
+      "downloads": 300,
       "publishedAt": "2026-11-14T19:02:34Z",
       "available": true
     },
@@ -400,7 +400,7 @@
       "id": 616274741,
       "tag": "v1.9.12",
       "name": "OPLUSBox-1.9.12.apk",
-      "downloads": 21,
+      "downloads": 22,
       "publishedAt": "2026-10-06T18:10:25Z",
       "available": true
     },
@@ -409,7 +409,7 @@
       "id": 616139949,
       "tag": "v1.9.11",
       "name": "OPLUSBox-1.9.11.apk",
-      "downloads": 26,
+      "downloads": 27,
       "publishedAt": "2026-10-06T17:11:18Z",
       "available": true
     },
@@ -418,7 +418,7 @@
       "id": 615984234,
       "tag": "v1.9.10",
       "name": "OPLUSBox-1.9.10.apk",
-      "downloads": 61,
+      "downloads": 62,
       "publishedAt": "2026-10-06T16:05:30Z",
       "available": true
     }
