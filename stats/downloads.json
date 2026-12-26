@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "repository": "daxiaamu/OPlusBox",
-  "updatedAt": "2026-12-26T07:31:58Z",
-  "totalDownloads": 9994,
+  "updatedAt": "2026-12-26T14:59:47Z",
+  "totalDownloads": 10021,
   "downloadsByRepository": {
-    "daxiaamu/OPlusBox": 9650,
-    "Xposed-Modules-Repo/com.daxiaamu.oplusbox": 344
+    "daxiaamu/OPlusBox": 9676,
+    "Xposed-Modules-Repo/com.daxiaamu.oplusbox": 345
   },
   "assets": [
     {
@@ -13,7 +13,7 @@
       "id": 824013500,
       "tag": "66-2.6.7",
       "name": "OPLUSBox-2.6.7.apk",
-      "downloads": 79,
+      "downloads": 80,
       "publishedAt": "2026-12-02T20:50:21Z",
       "available": true
     },
@@ -22,7 +22,7 @@
       "id": 824013035,
       "tag": "v2.6.7",
       "name": "OPLUSBox-2.6.7.apk",
-      "downloads": 1130,
+      "downloads": 1156,
       "publishedAt": "2026-12-02T20:50:18Z",
       "available": true
     },
