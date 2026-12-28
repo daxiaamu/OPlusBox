@@ -1,13 +1,31 @@
 {
   "schemaVersion": 2,
   "repository": "daxiaamu/OPlusBox",
-  "updatedAt": "2026-12-28T11:55:24Z",
-  "totalDownloads": 10192,
+  "updatedAt": "2026-12-28T21:02:20Z",
+  "totalDownloads": 10239,
   "downloadsByRepository": {
-    "daxiaamu/OPlusBox": 9845,
+    "daxiaamu/OPlusBox": 9892,
     "Xposed-Modules-Repo/com.daxiaamu.oplusbox": 347
   },
   "assets": [
+    {
+      "repository": "Xposed-Modules-Repo/com.daxiaamu.oplusbox",
+      "id": 960866379,
+      "tag": "67-2.6.8",
+      "name": "OPLUSBox-2.6.8.apk",
+      "downloads": 0,
+      "publishedAt": "2026-12-28T21:02:10Z",
+      "available": true
+    },
+    {
+      "repository": "daxiaamu/OPlusBox",
+      "id": 960865725,
+      "tag": "v2.6.8",
+      "name": "OPLUSBox-2.6.8.apk",
+      "downloads": 0,
+      "publishedAt": "2026-12-28T21:02:06Z",
+      "available": true
+    },
     {
       "repository": "Xposed-Modules-Repo/com.daxiaamu.oplusbox",
       "id": 824013500,
@@ -22,7 +40,7 @@
       "id": 824013035,
       "tag": "v2.6.7",
       "name": "OPLUSBox-2.6.7.apk",
-      "downloads": 1322,
+      "downloads": 1364,
       "publishedAt": "2026-12-02T20:50:18Z",
       "available": true
     },
@@ -49,7 +67,7 @@
       "id": 792564697,
       "tag": "v2.6.5",
       "name": "OPLUSBox-2.6.5.apk",
-      "downloads": 432,
+      "downloads": 433,
       "publishedAt": "2026-11-25T18:00:38Z",
       "available": true
     },
@@ -229,7 +247,7 @@
       "id": 682754310,
       "tag": "v2.5.0",
       "name": "OPLUSBox-2.5.0.apk",
-      "downloads": 286,
+      "downloads": 287,
       "publishedAt": "2026-10-27T20:19:00Z",
       "available": true
     },
@@ -364,7 +382,7 @@
       "id": 620313924,
       "tag": "v2.0.0",
       "name": "OPLUSBox-2.0.0.apk",
-      "downloads": 203,
+      "downloads": 204,
       "publishedAt": "2026-10-08T00:42:38Z",
       "available": true
     },
@@ -373,7 +391,7 @@
       "id": 619081454,
       "tag": "v1.9.15",
       "name": "OPLUSBox-1.9.15.apk",
-      "downloads": 128,
+      "downloads": 129,
       "publishedAt": "2026-10-07T15:37:15Z",
       "available": true
     },
@@ -418,7 +436,7 @@
       "id": 615984234,
       "tag": "v1.9.10",
       "name": "OPLUSBox-1.9.10.apk",
-      "downloads": 64,
+      "downloads": 65,
       "publishedAt": "2026-10-06T16:05:30Z",
       "available": true
     }
