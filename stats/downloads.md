@@ -1,18 +1,18 @@
 # APK 下载统计
 
-累计记录：**10,239 次**
+累计记录：**10,270 次**
 
-最近统计变化：2026-12-28T21:02:20Z（UTC）
+最近统计变化：2026-12-28T22:45:03Z（UTC）
 
 | 仓库 | 累计记录 |
 | --- | ---: |
-| [daxiaamu/OPlusBox](https://github.com/daxiaamu/OPlusBox) | 9,892 |
-| [Xposed-Modules-Repo/com.daxiaamu.oplusbox](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox) | 347 |
+| [daxiaamu/OPlusBox](https://github.com/daxiaamu/OPlusBox) | 9,919 |
+| [Xposed-Modules-Repo/com.daxiaamu.oplusbox](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox) | 351 |
 
 | 仓库 | 版本 | APK | 下载次数 | 状态 |
 | --- | --- | --- | ---: | --- |
-| Xposed-Modules-Repo/com.daxiaamu.oplusbox | [67-2.6.8](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox/releases/tag/67-2.6.8) | OPLUSBox-2.6.8.apk | 0 | 可下载 |
-| daxiaamu/OPlusBox | [v2.6.8](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.8) | OPLUSBox-2.6.8.apk | 0 | 可下载 |
+| Xposed-Modules-Repo/com.daxiaamu.oplusbox | [67-2.6.8](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox/releases/tag/67-2.6.8) | OPLUSBox-2.6.8.apk | 4 | 可下载 |
+| daxiaamu/OPlusBox | [v2.6.8](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.8) | OPLUSBox-2.6.8.apk | 27 | 可下载 |
 | Xposed-Modules-Repo/com.daxiaamu.oplusbox | [66-2.6.7](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox/releases/tag/66-2.6.7) | OPLUSBox-2.6.7.apk | 82 | 可下载 |
 | daxiaamu/OPlusBox | [v2.6.7](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.7) | OPLUSBox-2.6.7.apk | 1,364 | 可下载 |
 | daxiaamu/OPlusBox | [v2.6.6](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.6) | OPLUSBox-2.6.6.apk | 573 | 可下载 |
