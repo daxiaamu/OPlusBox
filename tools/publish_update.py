@@ -2,6 +2,7 @@ import hashlib,json,os,pathlib,re,subprocess,time,urllib.request,urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
 
+REQUIRED_CDNS = 10
 CDN_HOSTS = (
     'ghfast.top', 'gh-proxy.com', 'ghproxy.net', 'gh.llkk.cc',
     'ghp.keleyaa.com', 'gh.monlor.com', 'gh.jasonzeng.dev', 'gh.3w.pm',
@@ -57,8 +58,18 @@ def pick_cdns(official, sha, size):
 
     with ThreadPoolExecutor(max_workers=12) as pool:
         results=sorted(result for result in pool.map(benchmark,cdn_candidates(official,sha)) if result is not None)
-    selected=[url for _,url in results[:5]]
-    assert len({urllib.parse.urlparse(url).hostname for url in selected})==5, 'Five verified CDN hosts required; previous manifest preserved'
+    hosts={urllib.parse.urlparse(official).hostname}
+    selected=[]
+    for _,url in results:
+        host=urllib.parse.urlparse(url).hostname
+        if not host or host in hosts:
+            continue
+        hosts.add(host)
+        selected.append(url)
+        if len(selected)==REQUIRED_CDNS:
+            break
+    if len(selected)<REQUIRED_CDNS:
+        raise RuntimeError(f'Only {len(selected)}/{REQUIRED_CDNS} distinct CDNs verified; previous manifest preserved')
     print('Selected CDNs: '+', '.join(urllib.parse.urlparse(url).hostname for url in selected),flush=True)
     return selected
 
