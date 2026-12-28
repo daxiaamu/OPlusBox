@@ -11,6 +11,9 @@ CDN_HOSTS = (
     'gh-proxy.net', 'ghproxy.cfd', 'ghproxy.homeboyc.cn', 'gh.xxooo.cf',
     'gitproxy.click', 'ghp.ci', 'ghfile.geekbang.fun', 'gh.api.99988866.xyz',
     'gh.ddlc.top', 'ghproxy.markxu.icu',
+    'gh.sixyin.com', 'gh.404cafe.fun', 'gh.noki.eu.org', 'gh.noki.icu',
+    'edgeone.gh-proxy.org', 'hk.gh-proxy.org', 'cdn.gh-proxy.org',
+    'hk.gh-proxy.com', 'fastgit.cc', 'githubproxy.gohj99.site',
 )
 
 
