@@ -1,20 +1,20 @@
 # APK 下载统计
 
-累计记录：**10,501 次**
+累计记录：**10,544 次**
 
-最近统计变化：2026-12-31T21:58:24Z（UTC）
+最近统计变化：2027-01-01T02:54:18Z（UTC）
 
 | 仓库 | 累计记录 |
 | --- | ---: |
-| [daxiaamu/OPlusBox](https://github.com/daxiaamu/OPlusBox) | 10,132 |
-| [Xposed-Modules-Repo/com.daxiaamu.oplusbox](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox) | 369 |
+| [daxiaamu/OPlusBox](https://github.com/daxiaamu/OPlusBox) | 10,173 |
+| [Xposed-Modules-Repo/com.daxiaamu.oplusbox](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox) | 371 |
 
 | 仓库 | 版本 | APK | 下载次数 | 状态 |
 | --- | --- | --- | ---: | --- |
-| Xposed-Modules-Repo/com.daxiaamu.oplusbox | [67-2.6.8](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox/releases/tag/67-2.6.8) | OPLUSBox-2.6.8.apk | 22 | 可下载 |
-| daxiaamu/OPlusBox | [v2.6.8](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.8) | OPLUSBox-2.6.8.apk | 112 | 可下载 |
+| Xposed-Modules-Repo/com.daxiaamu.oplusbox | [67-2.6.8](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox/releases/tag/67-2.6.8) | OPLUSBox-2.6.8.apk | 24 | 可下载 |
+| daxiaamu/OPlusBox | [v2.6.8](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.8) | OPLUSBox-2.6.8.apk | 151 | 可下载 |
 | Xposed-Modules-Repo/com.daxiaamu.oplusbox | [66-2.6.7](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox/releases/tag/66-2.6.7) | OPLUSBox-2.6.7.apk | 82 | 可下载 |
-| daxiaamu/OPlusBox | [v2.6.7](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.7) | OPLUSBox-2.6.7.apk | 1,492 | 可下载 |
+| daxiaamu/OPlusBox | [v2.6.7](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.7) | OPLUSBox-2.6.7.apk | 1,494 | 可下载 |
 | daxiaamu/OPlusBox | [v2.6.6](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.6) | OPLUSBox-2.6.6.apk | 573 | 可下载 |
 | Xposed-Modules-Repo/com.daxiaamu.oplusbox | [65-2.6.6](https://github.com/Xposed-Modules-Repo/com.daxiaamu.oplusbox/releases/tag/65-2.6.6) | OPLUSBox-2.6.6.apk | 20 | 可下载 |
 | daxiaamu/OPlusBox | [v2.6.5](https://github.com/daxiaamu/OPlusBox/releases/tag/v2.6.5) | OPLUSBox-2.6.5.apk | 433 | 可下载 |
